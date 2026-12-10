@@ -19,10 +19,12 @@ arrange_score <- S7::new_generic(
 #'
 #' @name arrange_score
 #'
+#' @usage arrange_score(x, ...)
+#'
 #' @param x A score class object (e.g., `score_cor_pearson`).
 #'
-#' @param ... Further arguments passed to or from other methods.
-#' @param target A numeric value specifying the target value. The default
+#' @param ... Further arguments passed to or from other methods. Supports
+#' `target`, a numeric value specifying the target value. The default
 #' of `NULL` indicates that there is no target value.
 #'
 #' @return A tibble of score results.
@@ -75,13 +77,18 @@ fill_safe_value <- S7::new_generic("fill_safe_value", dispatch_args = "x")
 #'
 #' @name fill_safe_value
 #'
+#' @usage fill_safe_value(x, ...)
+#'
 #' @details
 #' If `transform = TRUE`, by default, all score objects use the identity transformation, except the
 #' correlation score object, which uses the absolute transformation.
 #'
 #' @param x A score class object (e.g., `score_cor_pearson`).
 #'
-#' @param return_results A logical value indicating whether to return results.
+#' @param ... Further arguments passed to or from other methods. Supports
+#' `return_results`, a logical value indicating whether to return results,
+#' and `transform`, a logical value indicating whether to apply the
+#' transformation.
 #'
 #' @return A tibble of score results.
 #'
@@ -156,11 +163,14 @@ show_best_score_prop <- S7::new_generic(
 #'
 #' @name show_best_score_prop
 #'
+#' @usage show_best_score_prop(x, ...)
+#'
 #' @param x A score class object (e.g., `score_cor_pearson`).
 #'
-#' @param ... Further arguments passed to or from other methods.
-#' @param prop_terms A numeric value specifying the proportion
-#' of predictors to consider.
+#' @param ... Further arguments passed to or from other methods. Supports
+#' `prop_terms`, a numeric value specifying the proportion of predictors to
+#' consider, and `target`, a numeric value specifying the target value (the
+#' default of `NULL` indicates that there is no target value).
 #'
 #' @return A tibble of score results.
 #'
@@ -231,11 +241,14 @@ show_best_score_num <- S7::new_generic(
 #'
 #' @name show_best_score_num
 #'
+#' @usage show_best_score_num(x, ...)
+#'
 #' @param x A score class object (e.g., `score_cor_pearson`).
 #'
-#' @param ... Further arguments passed to or from other methods.
-#' @param num_terms An integer value specifying the number
-#' of predictors to consider.
+#' @param ... Further arguments passed to or from other methods. Supports
+#' `num_terms`, an integer value specifying the number of predictors to
+#' consider, and `target`, a numeric value specifying the target value (the
+#' default of `NULL` indicates that there is no target value).
 #'
 #' @return A tibble of score results.
 #'
@@ -305,12 +318,14 @@ show_best_score_cutoff <- S7::new_generic(
 #'
 #' @name show_best_score_cutoff
 #'
+#' @usage show_best_score_cutoff(x, ...)
+#'
 #' @param x A score class object (e.g., `score_cor_pearson`).
 #'
-#' @param ... Further arguments passed to or from other methods.
-#' @param cutoff A numeric value specifying the cutoff value.
-#' @param target A numeric value specifying the target value. The default
-#' of `NULL` indicates that there is no target value.
+#' @param ... Further arguments passed to or from other methods. Supports
+#' `cutoff`, a numeric value specifying the cutoff value, and `target`, a
+#' numeric value specifying the target value (the default of `NULL`
+#' indicates that there is no target value).
 #'
 #' @return A tibble of score results.
 #'
@@ -381,14 +396,15 @@ show_best_score_dual <- S7::new_generic(
 #'
 #' @name show_best_score_dual
 #'
+#' @usage show_best_score_dual(x, ...)
+#'
 #' @param x A score class object (e.g., `score_cor_pearson`).
 #'
-#' @param ... Further arguments passed to or from other methods.
-#' @param prop_terms A numeric value specifying the proportion
-#' of predictors to consider.
-#' @param num_terms An integer value specifying the number
-#' of predictors to consider.
-#' @param cutoff A numeric value specifying the cutoff value.
+#' @param ... Further arguments passed to or from other methods. Supports
+#' `prop_terms`, a numeric value specifying the proportion of predictors to
+#' consider, `num_terms`, an integer value specifying the number of
+#' predictors to consider, and `cutoff`, a numeric value specifying the
+#' cutoff value.
 #'
 #' @return A tibble of score results.
 #'
@@ -642,6 +658,8 @@ bind_scores <- S7::new_generic("bind_scores", dispatch_args = "x")
 #'
 #' @name bind_scores
 #'
+#' @usage bind_scores(x, ...)
+#'
 #' @param x A list.
 #'
 #' @param ... Further arguments passed to or from other methods.
@@ -737,13 +755,17 @@ fill_safe_values <- S7::new_generic("fill_safe_values", dispatch_args = "x")
 #'
 #' @name fill_safe_values
 #'
+#' @usage fill_safe_values(x, ...)
+#'
 #' @details
 #' If `transform = TRUE`, by default, all score objects use the identity transformation, except the
 #' correlation score object, which uses the absolute transformation.
 #'
 #' @param x A list.
 #'
-#' @param ... Further arguments passed to or from other methods.
+#' @param ... Further arguments passed to or from other methods. Supports
+#' `transform`, a logical value indicating whether to apply the
+#' transformation.
 #'
 #' @return A tibble of scores results.
 #'

@@ -4,18 +4,17 @@
 \alias{show_best_score_dual}
 \title{Show best score, based on number or proportion of predictors with
 optional cutoff value \emph{(singular)}}
+\usage{
+show_best_score_dual(x, ...)
+}
 \arguments{
 \item{x}{A score class object (e.g., \code{score_cor_pearson}).}
 
-\item{...}{Further arguments passed to or from other methods.}
-
-\item{prop_terms}{A numeric value specifying the proportion
-of predictors to consider.}
-
-\item{num_terms}{An integer value specifying the number
-of predictors to consider.}
-
-\item{cutoff}{A numeric value specifying the cutoff value.}
+\item{...}{Further arguments passed to or from other methods. Supports
+\code{prop_terms}, a numeric value specifying the proportion of predictors to
+consider, \code{num_terms}, an integer value specifying the number of
+predictors to consider, and \code{cutoff}, a numeric value specifying the
+cutoff value.}
 }
 \value{
 A tibble of score results.

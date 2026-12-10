@@ -3,6 +3,9 @@
 \name{bind_scores}
 \alias{bind_scores}
 \title{Bind score class object, including their associated metadata and scores}
+\usage{
+bind_scores(x, ...)
+}
 \arguments{
 \item{x}{A list.}
 

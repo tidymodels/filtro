@@ -3,13 +3,16 @@
 \name{show_best_score_num}
 \alias{show_best_score_num}
 \title{Show best score, based on number of predictors \emph{(singular)}}
+\usage{
+show_best_score_num(x, ...)
+}
 \arguments{
 \item{x}{A score class object (e.g., \code{score_cor_pearson}).}
 
-\item{...}{Further arguments passed to or from other methods.}
-
-\item{num_terms}{An integer value specifying the number
-of predictors to consider.}
+\item{...}{Further arguments passed to or from other methods. Supports
+\code{num_terms}, an integer value specifying the number of predictors to
+consider, and \code{target}, a numeric value specifying the target value (the
+default of \code{NULL} indicates that there is no target value).}
 }
 \value{
 A tibble of score results.

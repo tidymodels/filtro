@@ -7,6 +7,12 @@ transformation. This is a *plural* scoring method. See
 [`fill_safe_value()`](https://filtro.tidymodels.org/dev/reference/fill_safe_value.md)
 for *singular* scoring method.
 
+## Usage
+
+``` r
+fill_safe_values(x, ...)
+```
+
 ## Arguments
 
 - x:
@@ -15,7 +21,9 @@ for *singular* scoring method.
 
 - ...:
 
-  Further arguments passed to or from other methods.
+  Further arguments passed to or from other methods. Supports
+  `transform`, a logical value indicating whether to apply the
+  transformation.
 
 ## Value
 

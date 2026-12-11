@@ -2,7 +2,14 @@
 
 ## filtro (development version)
 
-- Updates for compatibility with S7 \> 0.2.2.
+## filtro 0.2.1
+
+- Scoring generics work again with the development version of S7 (S7 \>
+  0.2.2) ([\#183](https://github.com/tidymodels/filtro/issues/183)).
+
+- Package documentation and vignettes no longer carry development or
+  work-in-progress warnings
+  ([\#184](https://github.com/tidymodels/filtro/issues/184)).
 
 ## filtro 0.2.0
 

@@ -2,6 +2,12 @@
 
 Show best score, based on proportion of predictors *(singular)*
 
+## Usage
+
+``` r
+show_best_score_prop(x, ...)
+```
+
 ## Arguments
 
 - x:
@@ -10,11 +16,10 @@ Show best score, based on proportion of predictors *(singular)*
 
 - ...:
 
-  Further arguments passed to or from other methods.
-
-- prop_terms:
-
-  A numeric value specifying the proportion of predictors to consider.
+  Further arguments passed to or from other methods. Supports
+  `prop_terms`, a numeric value specifying the proportion of predictors
+  to consider, and `target`, a numeric value specifying the target value
+  (the default of `NULL` indicates that there is no target value).
 
 ## Value
 

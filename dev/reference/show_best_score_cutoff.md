@@ -2,6 +2,12 @@
 
 Show best score, based on based on cutoff value *(singular)*
 
+## Usage
+
+``` r
+show_best_score_cutoff(x, ...)
+```
+
 ## Arguments
 
 - x:
@@ -10,16 +16,10 @@ Show best score, based on based on cutoff value *(singular)*
 
 - ...:
 
-  Further arguments passed to or from other methods.
-
-- cutoff:
-
-  A numeric value specifying the cutoff value.
-
-- target:
-
-  A numeric value specifying the target value. The default of `NULL`
-  indicates that there is no target value.
+  Further arguments passed to or from other methods. Supports `cutoff`,
+  a numeric value specifying the cutoff value, and `target`, a numeric
+  value specifying the target value (the default of `NULL` indicates
+  that there is no target value).
 
 ## Value
 

@@ -14,7 +14,7 @@ class_score_list
 
 ## Format
 
-An object of class `S7_S3_class` of length 3.
+An object of class `S7_S3_class` of length 6.
 
 ## Value
 

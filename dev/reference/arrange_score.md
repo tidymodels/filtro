@@ -2,6 +2,12 @@
 
 Arrange score
 
+## Usage
+
+``` r
+arrange_score(x, ...)
+```
+
 ## Arguments
 
 - x:
@@ -10,11 +16,8 @@ Arrange score
 
 - ...:
 
-  Further arguments passed to or from other methods.
-
-- target:
-
-  A numeric value specifying the target value. The default of `NULL`
+  Further arguments passed to or from other methods. Supports `target`,
+  a numeric value specifying the target value. The default of `NULL`
   indicates that there is no target value.
 
 ## Value

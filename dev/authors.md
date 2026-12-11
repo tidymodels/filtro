@@ -19,13 +19,13 @@ Source:
 [`DESCRIPTION`](https://github.com/tidymodels/filtro/blob/main/DESCRIPTION)
 
 Lin F, Kuhn M, Hvitfeldt E (2026). *filtro: Feature Selection Using
-Supervised Filter-Based Methods*. R package version 0.2.0.9000,
+Supervised Filter-Based Methods*. R package version 0.2.1.9000,
 <https://github.com/tidymodels/filtro>.
 
     @Manual{,
       title = {filtro: Feature Selection Using Supervised Filter-Based Methods},
       author = {Frances Lin and Max Kuhn and Emil Hvitfeldt},
       year = {2026},
-      note = {R package version 0.2.0.9000},
+      note = {R package version 0.2.1.9000},
       url = {https://github.com/tidymodels/filtro},
     }

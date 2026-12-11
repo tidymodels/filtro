@@ -5,6 +5,12 @@ associated metadata and scores. See
 [`fill_safe_values()`](https://filtro.tidymodels.org/dev/reference/fill_safe_values.md)
 for binding with safe-value handling.
 
+## Usage
+
+``` r
+bind_scores(x, ...)
+```
+
 ## Arguments
 
 - x:

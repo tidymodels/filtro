@@ -3,6 +3,12 @@
 Show best score, based on number or proportion of predictors with
 optional cutoff value *(singular)*
 
+## Usage
+
+``` r
+show_best_score_dual(x, ...)
+```
+
 ## Arguments
 
 - x:
@@ -11,19 +17,11 @@ optional cutoff value *(singular)*
 
 - ...:
 
-  Further arguments passed to or from other methods.
-
-- prop_terms:
-
-  A numeric value specifying the proportion of predictors to consider.
-
-- num_terms:
-
-  An integer value specifying the number of predictors to consider.
-
-- cutoff:
-
-  A numeric value specifying the cutoff value.
+  Further arguments passed to or from other methods. Supports
+  `prop_terms`, a numeric value specifying the proportion of predictors
+  to consider, `num_terms`, an integer value specifying the number of
+  predictors to consider, and `cutoff`, a numeric value specifying the
+  cutoff value.
 
 ## Value
 

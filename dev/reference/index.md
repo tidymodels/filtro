@@ -5,10 +5,10 @@
 - [`ames_scores_results`](https://filtro.tidymodels.org/dev/reference/ames_scores_results.md)
   : Ames exampled score results
 
-- [`arrange_score`](https://filtro.tidymodels.org/dev/reference/arrange_score.md)
+- [`arrange_score()`](https://filtro.tidymodels.org/dev/reference/arrange_score.md)
   : Arrange score
 
-- [`bind_scores`](https://filtro.tidymodels.org/dev/reference/bind_scores.md)
+- [`bind_scores()`](https://filtro.tidymodels.org/dev/reference/bind_scores.md)
   : Bind score class object, including their associated metadata and
   scores
 
@@ -20,12 +20,12 @@
 - [`dont_log_pvalues()`](https://filtro.tidymodels.org/dev/reference/dont_log_pvalues.md)
   : Disable -log10 transformation of p-values
 
-- [`fill_safe_value`](https://filtro.tidymodels.org/dev/reference/fill_safe_value.md)
+- [`fill_safe_value()`](https://filtro.tidymodels.org/dev/reference/fill_safe_value.md)
   :
 
   Fill safe value *(singular)*
 
-- [`fill_safe_values`](https://filtro.tidymodels.org/dev/reference/fill_safe_values.md)
+- [`fill_safe_values()`](https://filtro.tidymodels.org/dev/reference/fill_safe_values.md)
   :
 
   Fill safe values *(plural)*
@@ -84,23 +84,23 @@
   Show best desirability scores, based on proportion of predictors
   *(plural)*
 
-- [`show_best_score_cutoff`](https://filtro.tidymodels.org/dev/reference/show_best_score_cutoff.md)
+- [`show_best_score_cutoff()`](https://filtro.tidymodels.org/dev/reference/show_best_score_cutoff.md)
   :
 
   Show best score, based on based on cutoff value *(singular)*
 
-- [`show_best_score_dual`](https://filtro.tidymodels.org/dev/reference/show_best_score_dual.md)
+- [`show_best_score_dual()`](https://filtro.tidymodels.org/dev/reference/show_best_score_dual.md)
   :
 
   Show best score, based on number or proportion of predictors with
   optional cutoff value *(singular)*
 
-- [`show_best_score_num`](https://filtro.tidymodels.org/dev/reference/show_best_score_num.md)
+- [`show_best_score_num()`](https://filtro.tidymodels.org/dev/reference/show_best_score_num.md)
   :
 
   Show best score, based on number of predictors *(singular)*
 
-- [`show_best_score_prop`](https://filtro.tidymodels.org/dev/reference/show_best_score_prop.md)
+- [`show_best_score_prop()`](https://filtro.tidymodels.org/dev/reference/show_best_score_prop.md)
   :
 
   Show best score, based on proportion of predictors *(singular)*

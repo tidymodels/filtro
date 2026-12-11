@@ -5,15 +5,24 @@ transformation. This is a *singular* scoring method. See
 [`fill_safe_values()`](https://filtro.tidymodels.org/dev/reference/fill_safe_values.md)
 for *plural* scoring method.
 
+## Usage
+
+``` r
+fill_safe_value(x, ...)
+```
+
 ## Arguments
 
 - x:
 
   A score class object (e.g., `score_cor_pearson`).
 
-- return_results:
+- ...:
 
-  A logical value indicating whether to return results.
+  Further arguments passed to or from other methods. Supports
+  `return_results`, a logical value indicating whether to return
+  results, and `transform`, a logical value indicating whether to apply
+  the transformation.
 
 ## Value
 

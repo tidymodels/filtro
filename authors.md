@@ -16,7 +16,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/tidymodels/filtro/blob/v0.2.1/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/tidymodels/filtro/blob/main/DESCRIPTION)
 
 Lin F, Kuhn M, Hvitfeldt E (2026). *filtro: Feature Selection Using
 Supervised Filter-Based Methods*. R package version 0.2.1,

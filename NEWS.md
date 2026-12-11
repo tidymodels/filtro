@@ -1,3 +1,5 @@
+# filtro (development version)
+
 # filtro 0.2.1
 
 * Scoring generics work again with the development version of S7

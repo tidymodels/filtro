@@ -3,12 +3,14 @@
 \name{arrange_score}
 \alias{arrange_score}
 \title{Arrange score}
+\usage{
+arrange_score(x, ...)
+}
 \arguments{
 \item{x}{A score class object (e.g., \code{score_cor_pearson}).}
 
-\item{...}{Further arguments passed to or from other methods.}
-
-\item{target}{A numeric value specifying the target value. The default
+\item{...}{Further arguments passed to or from other methods. Supports
+\code{target}, a numeric value specifying the target value. The default
 of \code{NULL} indicates that there is no target value.}
 }
 \value{
@@ -18,7 +20,7 @@ A tibble of score results.
 Arrange score
 }
 \examples{
-\dontshow{if (rlang::is_installed("modeldata")) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (rlang::is_installed("modeldata")) withAutoprint(\{ # examplesIf}
 
 library(dplyr)
 

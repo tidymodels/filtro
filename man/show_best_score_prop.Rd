@@ -3,13 +3,16 @@
 \name{show_best_score_prop}
 \alias{show_best_score_prop}
 \title{Show best score, based on proportion of predictors \emph{(singular)}}
+\usage{
+show_best_score_prop(x, ...)
+}
 \arguments{
 \item{x}{A score class object (e.g., \code{score_cor_pearson}).}
 
-\item{...}{Further arguments passed to or from other methods.}
-
-\item{prop_terms}{A numeric value specifying the proportion
-of predictors to consider.}
+\item{...}{Further arguments passed to or from other methods. Supports
+\code{prop_terms}, a numeric value specifying the proportion of predictors to
+consider, and \code{target}, a numeric value specifying the target value (the
+default of \code{NULL} indicates that there is no target value).}
 }
 \value{
 A tibble of score results.
@@ -18,7 +21,7 @@ A tibble of score results.
 Show best score, based on proportion of predictors \emph{(singular)}
 }
 \examples{
-\dontshow{if (rlang::is_installed("modeldata")) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (rlang::is_installed("modeldata")) withAutoprint(\{ # examplesIf}
 
 library(dplyr)
 

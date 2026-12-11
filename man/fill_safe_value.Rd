@@ -3,10 +3,16 @@
 \name{fill_safe_value}
 \alias{fill_safe_value}
 \title{Fill safe value \emph{(singular)}}
+\usage{
+fill_safe_value(x, ...)
+}
 \arguments{
 \item{x}{A score class object (e.g., \code{score_cor_pearson}).}
 
-\item{return_results}{A logical value indicating whether to return results.}
+\item{...}{Further arguments passed to or from other methods. Supports
+\code{return_results}, a logical value indicating whether to return results,
+and \code{transform}, a logical value indicating whether to apply the
+transformation.}
 }
 \value{
 A tibble of score results.
@@ -20,7 +26,7 @@ If \code{transform = TRUE}, by default, all score objects use the identity trans
 correlation score object, which uses the absolute transformation.
 }
 \examples{
-\dontshow{if (rlang::is_installed("modeldata")) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (rlang::is_installed("modeldata")) withAutoprint(\{ # examplesIf}
 
 library(dplyr)
 

@@ -3,10 +3,15 @@
 \name{fill_safe_values}
 \alias{fill_safe_values}
 \title{Fill safe values \emph{(plural)}}
+\usage{
+fill_safe_values(x, ...)
+}
 \arguments{
 \item{x}{A list.}
 
-\item{...}{Further arguments passed to or from other methods.}
+\item{...}{Further arguments passed to or from other methods. Supports
+\code{transform}, a logical value indicating whether to apply the
+transformation.}
 }
 \value{
 A tibble of scores results.
@@ -20,7 +25,7 @@ If \code{transform = TRUE}, by default, all score objects use the identity trans
 correlation score object, which uses the absolute transformation.
 }
 \examples{
-\dontshow{if (rlang::is_installed("modeldata")) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
+\dontshow{if (rlang::is_installed("modeldata")) withAutoprint(\{ # examplesIf}
 
 library(dplyr)
 

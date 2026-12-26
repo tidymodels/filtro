@@ -304,19 +304,18 @@ get_imp_rf_partykit <- function(object, data, formula, weights, ...) {
   complete_obs <- stats::complete.cases(data)
   data <- data[complete_obs, , drop = FALSE]
 
-  if (!is.null(weights)) {
-    weights <- weights[complete_obs]
-  } else {
-    weights <- rep(1.0, nrow(data))
-  }
-
   cl <- rlang::call2(
     "cforest",
     .ns = "partykit",
     formula = quote(formula), # Do we want rlang::expr() instead?
-    data = quote(data),
-    weights = quote(weights)
+    data = quote(data)
   )
+
+  # Omit weights when NULL so cforest() uses unweighted uniform sampling
+  if (!is.null(weights)) {
+    weights <- weights[complete_obs]
+    cl <- rlang::call_modify(cl, weights = quote(weights))
+  }
 
   opts <- list(...)
 

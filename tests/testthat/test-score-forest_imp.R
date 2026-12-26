@@ -217,7 +217,6 @@ test_that("computations - classification task via partykit", {
 
   # ----------------------------------------------------------------------------
 
-  # Repeatedly find different results than the fit() call above
   set.seed(42)
   fit_partykit <- partykit::cforest(
     formula = class ~ .,
@@ -233,9 +232,8 @@ test_that("computations - classification task via partykit", {
     dplyr::full_join(imp_partykit_raw, by = "predictor")
 
   expect_equal(
-    rank(imp_partykit_merge$score),
-    rank(imp_partykit_merge$raw),
-    tolerance = 0.1
+    imp_partykit_merge$score,
+    imp_partykit_merge$raw
   )
 
   # ----------------------------------------------------------------------------
@@ -279,9 +277,8 @@ test_that("computations - regression task via partykit", {
     dplyr::full_join(imp_partykit_raw, by = "predictor")
 
   expect_equal(
-    rank(imp_partykit_merge$score),
-    rank(imp_partykit_merge$raw),
-    tolerance = 0.1
+    imp_partykit_merge$score,
+    imp_partykit_merge$raw
   )
 
   # ----------------------------------------------------------------------------
@@ -290,6 +287,43 @@ test_that("computations - regression task via partykit", {
   expect_equal(ames_imp_rf_conditional_res@inclusive, rep(FALSE, 2))
   expect_equal(ames_imp_rf_conditional_res@fallback_value, Inf)
   expect_equal(ames_imp_rf_conditional_res@direction, "maximize")
+})
+
+test_that("computations - regression task via partykit with case weights", {
+  skip_if_not_installed("modeldata")
+
+  set.seed(1)
+  ames_subset <-
+    helper_ames() |>
+    dplyr::slice_sample(n = 50, by = Street) |>
+    dplyr::select(Sale_Price, Lot_Area, MS_Zoning) |>
+    dplyr::mutate(Sale_Price = log10(Sale_Price))
+
+  case_wts <- seq(0.5, 1.5, length.out = nrow(ames_subset))
+
+  set.seed(42)
+  ames_imp_rf_conditional_res <- score_imp_rf_conditional |>
+    fit(Sale_Price ~ ., data = ames_subset, case_weights = case_wts, trees = 25)
+
+  set.seed(42)
+  fit_partykit <- partykit::cforest(
+    formula = Sale_Price ~ .,
+    data = ames_subset,
+    weights = case_wts,
+    ntree = 25
+  )
+  imp_partykit_raw <- partykit::varimp(fit_partykit, conditional = TRUE)
+  imp_partykit_raw <-
+    tibble::enframe(imp_partykit_raw, name = "predictor", value = "raw")
+
+  imp_partykit_merge <-
+    ames_imp_rf_conditional_res@results |>
+    dplyr::full_join(imp_partykit_raw, by = "predictor")
+
+  expect_equal(
+    imp_partykit_merge$score,
+    imp_partykit_merge$raw
+  )
 })
 
 # ------------------------------------------------------------------------------
